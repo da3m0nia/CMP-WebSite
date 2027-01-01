@@ -1,52 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CMP — Cafe Management Panel</title>
 <meta name="description" content="Cashier, costs, profit and staff hours in one installable app. Persian interface, runs on Cloudflare.">
+<meta name="version" content="8.1.6">
+<meta name="theme-color" content="#f3f8ff">
+<meta property="og:type" content="website">
 <meta property="og:title" content="CMP — Cafe Management Panel">
 <meta property="og:description" content="Cashier, costs, profit and staff hours in one installable app.">
+<meta property="og:url" content="https://da3m0nia.github.io/CMP-WebSite/">
+<meta property="og:image" content="https://da3m0nia.github.io/CMP-WebSite/assets/img/showcase/hero-light.webp">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/estedad-font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/vazirmatn-font.woff2" as="font" type="font/woff2" crossorigin>
 <script>(function(d){var t;try{t=localStorage.getItem('cmp-theme')}catch(e){}d.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=8.1.6">
 </head>
 <body>
-<div class="bar"></div>
+<a class="skip" href="#home">Skip to content</a>
+<div class="bar" aria-hidden="true"></div>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <header class="top"><nav class="wrap" aria-label="Main">
-<a class="brand" href="#home"><img src="assets/img/icon.svg" alt="">CMP</a>
-<div class="links" id="links"><a href="#features">Features</a><a href="#themes">Themes</a><a href="#screens">Screens</a><a href="#docs">Docs</a><a href="#security">Security</a><a href="#libraries">Libraries</a></div>
-<button class="ib" id="theme" aria-label="Switch light or dark theme"></button>
-<button class="ib menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button>
+<a class="brand" href="#home"><img src="assets/img/icon.svg" alt="" width="34" height="34">CMP</a>
+<div class="links" id="links"><i class="pill" aria-hidden="true"></i><a href="#features">Features</a><a href="#themes">Themes</a><a href="#screens">Screens</a><a href="#docs">Docs</a><a href="#security">Security</a><a href="#libraries">Libraries</a></div>
+<button type="button" class="ib" id="theme" aria-label="Switch light or dark theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+<button type="button" class="ib menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </nav></header>
-<main id="home">
+<main id="home" tabindex="-1">
 <div class="hero wrap">
-<span class="chip"><b></b>Version 8.1.4 · Installable app</span>
-<h1>Run your cafe <span class="grad">beautifully.</span></h1>
-<p class="lead">Cashier, costs, profit and staff hours in one installable app. With a Persian interface, running on Cloudflare.</p>
-<p class="lead">☕ <strong>Designed and developed exclusively for Cafe Kaghazi</strong> by MILO.</p>
-<div class="cta"><a class="btn main" href="#docs">Get started →</a><a class="btn" href="#screens">See it in action</a></div>
+<span class="chip"><b></b>Version 8.1.6 · Installable app</span>
+<h1><span class="w">Run</span> <span class="w">your</span> <span class="w">cafe</span> <span class="w grad">beautifully.</span></h1>
+<p class="lead">Cashier, costs, profit and staff hours in one installable app. Persian interface. Runs on Cloudflare.</p>
+<p class="lead"><strong>Designed and developed exclusively for Cafe Kaghazi</strong> by MILO.</p>
+<div class="cta"><a class="btn main" href="#p-setup">Get started<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="#screens">See it in action</a></div>
 <div class="stage"><div class="tilt"><img data-shot="showcase/hero" src="assets/img/showcase/hero-light.webp" alt="CMP counter on a computer and a phone" width="2560" height="1600" fetchpriority="high">
-<div class="float f1">⚡ Checkout in seconds</div><div class="float f2">📶 Works offline</div><div class="float f3">📈 Real profit</div></div></div>
+<div class="float f1"><img src="assets/icons/fast-cashier.svg" alt="" width="28" height="28">Checkout in seconds</div><div class="float f2"><img src="assets/icons/offline.svg" alt="" width="28" height="28">Works offline</div><div class="float f3"><img src="assets/icons/real-profit.svg" alt="" width="28" height="28">Real profit</div></div></div>
+<ul class="stats wrap"><li class="rv"><b data-count="12">12</b><span>keyboard shortcuts</span></li><li class="rv"><b data-count="2">2</b><span>print sizes: A4 and 80 mm</span></li><li class="rv"><b data-count="7">7</b><span>day sales forecast</span></li><li class="rv"><b>0</b><span>outside CDNs</span></li></ul>
 </div>
-<div class="marquee" aria-hidden="true"><div><span>✦ Cashier</span><span>✦ Recipes and costs</span><span>✦ Real profit</span><span>✦ QR clock-in</span><span>✦ Offline orders</span><span>✦ Jalali dates</span><span>✦ A4 invoice</span><span>✦ 80 mm receipt</span><span>✦ Low-stock alerts</span><span>✦ Excel and PDF export</span><span>✦ Light and dark</span><span>✦ Cashier</span><span>✦ Recipes and costs</span><span>✦ Real profit</span><span>✦ QR clock-in</span><span>✦ Offline orders</span><span>✦ Jalali dates</span><span>✦ A4 invoice</span><span>✦ 80 mm receipt</span><span>✦ Low-stock alerts</span><span>✦ Excel and PDF export</span><span>✦ Light and dark</span></div></div>
+<div class="marquee" aria-hidden="true"><div><p><span><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="20" height="20">QR clock-in</span><span><img class="i" src="assets/icons/offline.svg" alt="" width="20" height="20">Offline orders</span><span><img class="i" src="assets/icons/clock-out.svg" alt="" width="20" height="20">Jalali dates</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">A4 invoice</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">80 mm receipt</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">Low-stock alerts</span><span><img class="i" src="assets/icons/reports.svg" alt="" width="20" height="20">Excel and PDF export</span><span><img class="i" src="assets/icons/animations.svg" alt="" width="20" height="20">Light and dark</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">Recipes and costs</span><span><img class="i" src="assets/icons/real-profit.svg" alt="" width="20" height="20">Real profit</span></p><p><span><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="20" height="20">QR clock-in</span><span><img class="i" src="assets/icons/offline.svg" alt="" width="20" height="20">Offline orders</span><span><img class="i" src="assets/icons/clock-out.svg" alt="" width="20" height="20">Jalali dates</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">A4 invoice</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">80 mm receipt</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">Low-stock alerts</span><span><img class="i" src="assets/icons/reports.svg" alt="" width="20" height="20">Excel and PDF export</span><span><img class="i" src="assets/icons/animations.svg" alt="" width="20" height="20">Light and dark</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">Recipes and costs</span><span><img class="i" src="assets/icons/real-profit.svg" alt="" width="20" height="20">Real profit</span></p></div></div>
 <section class="block wrap" id="features"><div class="head rv"><small>Features</small><h2>Everything behind the counter</h2><p>From the first order of the day to the daily close.</p></div>
-<div class="why"><div class="card rv"><em>⚡</em><strong>Fast cashier</strong>Tap items and check out in seconds, by piece or by gram, even when the internet drops.</div><div class="card rv"><em>📈</em><strong>Real profit</strong>Recipes turn every sale into real cost and margin.</div><div class="card rv"><em>👥</em><strong>Simple staff hours</strong>QR clock-in, automatic shift closing and payroll.</div><div class="card rv"><em>💸</em><strong>Free to start</strong>A normal cafe fits in Cloudflare's free plan.</div><div class="card rv"><em>📱</em><strong>Any device</strong>Phone, tablet or computer, installable like an app.</div><div class="card rv"><em>🇮🇷</em><strong>Persian first</strong>Right-to-left layout, Jalali dates, Toman prices, light and dark themes.</div></div><div class="bento"><article class="card rv wide"><div class="ico">🛒</div><h3>Counter</h3><p>Grid or list view, categories, search, discounts (amount or percent), swipe to remove on phones.</p></article><article class="card rv"><div class="ico">🧾</div><h3>Orders</h3><p>Today, week, month, all time or a custom Jalali range. A4 invoice and 80 mm receipt. Deleting an order returns its ingredients to stock.</p></article><article class="card rv"><div class="ico">📖</div><h3>Menu</h3><p>Add, edit, drag to reorder, bulk select, or pause an item without deleting it.</p></article><article class="card rv"><div class="ico">🥛</div><h3>Ingredients and recipes</h3><p>Price per 1000 g, per gram or per piece. Stock tracking, low-stock alerts (500 g or less, 50 pieces or less), cost and margin for each product.</p></article><article class="card rv"><div class="ico">💰</div><h3>Profit and loss</h3><p>Ingredient cost, fixed expenses spread across days, and payroll in one view.</p></article><article class="card rv wide"><div class="ico">📊</div><h3>Reports</h3><p>Revenue trend, category and weekday comparison, busy-hours heatmap, top and bottom 10, 7-day forecast, month and year comparison, stock usage with days left, daily close (Z-report), Excel and PDF export.</p></article><article class="card rv"><div class="ico">👥</div><h3>Staff and shifts</h3><p>Positions and hourly rates, QR clock-in and clock-out, live timers, automatic closing, manual shifts, payroll per person.</p></article><article class="card rv wide"><div class="ico">📶</div><h3>Offline</h3><p>Orders are saved on the device and sent once when the connection returns. Fonts, charts and QR tools are bundled, so no outside CDN is needed.</p></article><article class="card rv"><div class="ico">🎚️</div><h3>Animation levels</h3><p>Full, Optimized (battery saver) or Off, remembered per device.</p></article></div><p class="rv" style="text-align:center;margin-top:22px">Stock is deducted in the same step as the order, and each order <strong>keeps the cost it was sold at</strong>, so later price changes never rewrite old profit.</p></section>
+<div class="why">
+<div class="card rv"><img class="ico" src="assets/icons/fast-cashier.svg" alt="" width="52" height="52"><h3>Fast cashier</h3><p>Tap items and check out in seconds, by piece or by gram, even when the internet drops.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/real-profit.svg" alt="" width="52" height="52"><h3>Real profit</h3><p>Recipes turn every sale into real cost and margin.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/staff-hours.svg" alt="" width="52" height="52"><h3>Simple staff hours</h3><p>QR clock-in, automatic shift closing and payroll.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/free-to-start.svg" alt="" width="52" height="52"><h3>Free to start</h3><p>A typical cafe fits within Cloudflare's free plan.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/any-device.svg" alt="" width="52" height="52"><h3>Any device</h3><p>Works on phones, tablets and computers, and installs like an app.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/persian-first.svg" alt="" width="52" height="52"><h3>Persian first</h3><p>Right-to-left layout, Jalali dates, Toman prices, light and dark themes.</p></div>
+</div>
+<div class="bento">
+<article class="card rv wide"><img class="ico" src="assets/icons/counter.svg" alt="" width="52" height="52"><h3>Counter</h3><p>Grid or list view, categories, search, discounts (amount or percent), swipe to remove on phones.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/orders.svg" alt="" width="52" height="52"><h3>Orders</h3><p>Today, this week, this month, last month, all time or a custom Jalali range. A4 invoice and 80 mm receipt. Deleting an order returns its ingredients to stock.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/menu.svg" alt="" width="52" height="52"><h3>Menu</h3><p>Add, edit, drag to reorder, bulk select, or pause an item without deleting it.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/ingredients.svg" alt="" width="52" height="52"><h3>Ingredients and recipes</h3><p>Price per 1000 g, per gram or per piece. Stock tracking, low-stock alerts (500 g or less, 50 pieces or less), cost and margin for each product.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/profit-and-loss.svg" alt="" width="52" height="52"><h3>Profit and loss</h3><p>Ingredient cost, fixed expenses spread across days, and payroll in one view.</p></article>
+<article class="card rv wide"><img class="ico" src="assets/icons/reports.svg" alt="" width="52" height="52"><h3>Reports</h3><p>Revenue trend, category and weekday comparison, busy-hours heatmap, top and bottom 10, 7-day forecast, month and year comparison, stock usage with days left, daily close (Z-report), Excel and PDF export.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/staff-and-shifts.svg" alt="" width="52" height="52"><h3>Staff and shifts</h3><p>Positions and hourly rates, QR clock-in and clock-out, live timers, automatic closing, manual shifts, payroll per person.</p></article>
+<article class="card rv wide"><img class="ico" src="assets/icons/offline.svg" alt="" width="52" height="52"><h3>Offline</h3><p>Orders are saved on the device and sent once when the connection returns. Fonts, charts and QR tools are bundled, so no outside CDN is needed.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/animations.svg" alt="" width="52" height="52"><h3>Animation levels</h3><p>Full, Optimized (battery saver) or Off, remembered per device.</p></article>
+</div>
+<p class="aside rv">Stock is deducted in the same step as the order, and each order <strong>keeps the cost it was sold at</strong>, so later price changes never rewrite old profit.</p></section>
+<section class="block wrap"><div class="head rv"><small>How it works</small><h2>A day at the cafe</h2><p>Four steps from opening to closing.</p></div>
+<ol class="flow">
+<li class="rv"><img class="ico" src="assets/icons/cashier.svg" alt="" width="52" height="52"><h3>Sign in</h3><p>Cashier or owner, each with their own password.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/counter.svg" alt="" width="52" height="52"><h3>Tap items</h3><p>By piece or by gram, with discounts when needed.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/orders.svg" alt="" width="52" height="52"><h3>Submit order</h3><p>Stock is deducted in the same step.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/reports.svg" alt="" width="52" height="52"><h3>Daily close</h3><p>The Z-report sums up the day.</p></li>
+</ol></section>
 <section class="block wrap" id="themes"><div class="head rv"><small>Themes</small><h2>Day shift, night shift</h2><p>Drag the handle to compare the light and dark counter.</p></div>
-<div class="compare rv"><img src="assets/img/desktop/counter-dark.webp" alt="Counter in the dark theme" loading="lazy"><img class="over" src="assets/img/desktop/counter-light.webp" alt="Counter in the light theme" loading="lazy"><div class="line"></div><input type="range" min="0" max="100" value="50" aria-label="Compare light and dark themes"></div></section>
+<div class="compare rv"><img src="assets/img/desktop/counter-dark.webp" alt="Counter in the dark theme" loading="lazy" width="2304" height="1512"><img class="over" src="assets/img/desktop/counter-light.webp" alt="Counter in the light theme" loading="lazy" width="2304" height="1512"><div class="line"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div><input type="range" min="0" max="100" value="50" aria-label="Compare light and dark themes"></div></section>
 <section class="block wrap" id="screens"><div class="head rv"><small>Screens</small><h2>Made for every screen</h2><p>The pictures use sample data. Tap any of them to enlarge it.</p></div>
-<div class="tabs" id="device"><button data-d="desktop">🖥️ Computer</button><button data-d="mobile">📱 Phone</button></div>
+<div class="tabs rv" id="device"><button type="button" data-d="desktop"><img src="assets/icons/computer.svg" alt="" width="24" height="24">Computer</button><button type="button" data-d="mobile"><img src="assets/icons/phone.svg" alt="" width="24" height="24">Phone</button></div>
 <div id="gal" class="gal"></div>
-<div class="rv"><img class="big" data-shot="showcase/mobile-trio" src="assets/img/showcase/mobile-trio-light.webp" alt="Profit report, counter and cart on three phones" loading="lazy"></div>
-<div class="rv"><img class="big r" data-shot="showcase/reports" src="assets/img/showcase/reports-light.webp" alt="Charts and busy-hours heatmap" loading="lazy"></div></section>
+<div class="rv"><img class="big" data-shot="showcase/mobile-trio" src="assets/img/showcase/mobile-trio-light.webp" alt="Profit report, counter and cart on three phones" loading="lazy" width="2400" height="1664"></div>
+<div class="rv"><img class="big r" data-shot="showcase/reports" src="assets/img/showcase/reports-light.webp" alt="Category share, weekday comparison and busy-hours heatmap" loading="lazy" width="2560" height="1600"></div></section>
 <section class="block wrap" id="docs"><div class="head rv"><small>Documentation</small><h2>Up and running, step by step</h2><p>Setup, daily use, backup and help in one place.</p></div>
-<div class="docs"><div class="side" role="tablist" aria-label="Documentation"><button role="tab" data-p="p-setup" aria-controls="p-setup">🚀 Setup</button><button role="tab" data-p="p-daily" aria-controls="p-daily">🧭 Daily use</button><button role="tab" data-p="p-keys" aria-controls="p-keys">⌨️ Shortcuts</button><button role="tab" data-p="p-backup" aria-controls="p-backup">💾 Backup</button><button role="tab" data-p="p-restore" aria-controls="p-restore">♻️ Restore</button><button role="tab" data-p="p-delete" aria-controls="p-delete">🧹 Delete data</button><button role="tab" data-p="p-help" aria-controls="p-help">🛟 Help</button></div><div><article class="panel" role="tabpanel" id="p-setup"><h2>🚀 Setup</h2>
-<p>You do this once. Each command has its own <strong>copy
-button</strong>: copy, paste into a terminal, press
-<strong>Enter</strong>, and wait for it to finish.</p>
+<div class="docs"><div class="side" role="tablist" aria-label="Documentation">
+<button type="button" role="tab" id="t-setup" data-p="p-setup" aria-controls="p-setup"><img class="i" src="assets/icons/setup.svg" alt="" width="24" height="24"><span>Setup</span></button>
+<button type="button" role="tab" id="t-daily-use" data-p="p-daily-use" aria-controls="p-daily-use"><img class="i" src="assets/icons/daily-use.svg" alt="" width="24" height="24"><span>Daily use</span></button>
+<button type="button" role="tab" id="t-shortcuts" data-p="p-shortcuts" aria-controls="p-shortcuts"><img class="i" src="assets/icons/shortcuts.svg" alt="" width="24" height="24"><span>Shortcuts</span></button>
+<button type="button" role="tab" id="t-backup" data-p="p-backup" aria-controls="p-backup"><img class="i" src="assets/icons/backup.svg" alt="" width="24" height="24"><span>Backup</span></button>
+<button type="button" role="tab" id="t-restore" data-p="p-restore" aria-controls="p-restore"><img class="i" src="assets/icons/restore.svg" alt="" width="24" height="24"><span>Restore</span></button>
+<button type="button" role="tab" id="t-delete-data" data-p="p-delete-data" aria-controls="p-delete-data"><img class="i" src="assets/icons/delete-data.svg" alt="" width="24" height="24"><span>Delete data</span></button>
+<button type="button" role="tab" id="t-troubleshooting" data-p="p-troubleshooting" aria-controls="p-troubleshooting"><img class="i" src="assets/icons/help.svg" alt="" width="24" height="24"><span>Help</span></button>
+</div><div>
+<article class="panel" role="tabpanel" id="p-setup" aria-labelledby="t-setup">
+<h2><img class="i" src="assets/icons/setup.svg" alt="" width="32" height="32"> Setup</h2>
+<p>Setup is a one-time task. Each command block has a <strong>copy button</strong>: copy the command, paste it into a terminal, press <strong>Enter</strong> and wait for it to finish.</p>
 <h3>Requirements</h3>
 <div class="tw"><table>
 <thead>
@@ -62,8 +103,7 @@ button</strong>: copy, paste into a terminal, press
 </tr>
 <tr>
 <td><strong>Node.js 22.19 or newer</strong></td>
-<td>Install the LTS version from <a
-href="https://nodejs.org">nodejs.org</a></td>
+<td>Install the LTS version from <a href="https://nodejs.org">nodejs.org</a></td>
 </tr>
 <tr>
 <td><strong>The project folder</strong></td>
@@ -71,25 +111,19 @@ href="https://nodejs.org">nodejs.org</a></td>
 </tr>
 </tbody>
 </table></div>
-<p>Open a terminal <strong>inside the project folder</strong>: on
-Windows, type <code>cmd</code> in the File Explorer address bar; on
-macOS, right-click the folder and choose <em>New Terminal at
-Folder</em>; on Linux, choose <em>Open in Terminal</em>.</p>
+<p>Open a terminal <strong>inside the project folder</strong>: on Windows, type <code>cmd</code> in the File Explorer address bar; on macOS, right-click the folder and choose <em>New Terminal at Folder</em>; on Linux, choose <em>Open in Terminal</em>.</p>
 <p>Check your Node.js version:</p>
 <pre><code>node -v</code></pre>
 <h3>1. Install the tools</h3>
 <pre><code>npm install</code></pre>
 <h3>2. Sign in to Cloudflare</h3>
-<p>A browser tab opens. Click <strong>Allow</strong>.</p>
+<p>Run the command, then click <strong>Allow</strong> in the browser tab that opens.</p>
 <pre><code>npx wrangler login</code></pre>
 <h3>3. Create the database</h3>
 <pre><code>npx wrangler d1 create cmp_db</code></pre>
-<p>Copy the <code>database_id</code> it prints. If Wrangler offers to
-add the database to your configuration, answer <strong>No</strong>.</p>
-<h3 id="4-set-your-database-id">4. Set your database id</h3>
-<p>Open <code>wrangler.toml</code> and replace
-<code>PASTE-YOUR-DATABASE-ID-HERE</code> with your
-<code>database_id</code>:</p>
+<p>Copy the <code>database_id</code> it prints. If Wrangler offers to add the database to your configuration, answer <strong>No</strong>.</p>
+<h3 id="set-database-id">4. Set your database id</h3>
+<p>Open <code>wrangler.toml</code> and replace <code>PASTE-YOUR-DATABASE-ID-HERE</code> with your <code>database_id</code>:</p>
 <pre><code>[[d1_databases]]
 binding = &quot;DB&quot;
 database_name = &quot;cmp_db&quot;
@@ -98,11 +132,8 @@ database_id = &quot;PASTE-YOUR-DATABASE-ID-HERE&quot;</code></pre>
 <pre><code>npm run db:init</code></pre>
 <h3>6. Put the app online</h3>
 <pre><code>npm run deploy</code></pre>
-<p>The command prints your panel address, such as
-<code>https://cmp.your-name.workers.dev</code>. You can attach your own
-domain in the Cloudflare dashboard.</p>
-<h3>7. Change both passwords now
-🔴</h3>
+<p>The command prints your panel address, such as <code>https://cmp.your-name.workers.dev</code>. You can attach your own domain in the Cloudflare dashboard.</p>
+<h3><img class="i" src="assets/icons/passwords.svg" alt="" width="24" height="24"> 7. Change both passwords now</h3>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -121,16 +152,15 @@ domain in the Cloudflare dashboard.</p>
 </tr>
 </tbody>
 </table></div>
-<blockquote>
-<p><strong>⚠️ Warning:</strong> Sign in as the owner, open <strong>Management →
-Security</strong>, and change <strong>both</strong> passwords. Until you
-do, anyone who knows the defaults can get in.</p>
-</blockquote>
-<p>The panel starts with an empty menu and no ingredients. Add your
-menu, ingredients, prices and employees. Done! ☕</p>
-</article><article class="panel" role="tabpanel" id="p-daily"><h2>🧭 Daily use</h2>
-<p>The panel is in Persian. Screen and button names in this guide are
-English translations.</p>
+<div class="note warning">
+<p><strong>Warning:</strong> Sign in as the owner, open <strong>Management → Security</strong>, and change <strong>both</strong> passwords. Until you do, anyone who knows the defaults can get in.</p>
+</div>
+<p>The panel starts with an empty menu and no ingredients. Add your menu, ingredients, prices and employees.</p>
+<p><img class="i" src="assets/icons/done.svg" alt="" width="22" height="22"> <strong>Done!</strong></p>
+</article>
+<article class="panel" role="tabpanel" id="p-daily-use" aria-labelledby="t-daily-use">
+<h2><img class="i" src="assets/icons/daily-use.svg" alt="" width="32" height="32"> Daily use</h2>
+<p>The panel is in Persian. Screen and button names in this guide are English translations.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -140,36 +170,31 @@ English translations.</p>
 </thead>
 <tbody>
 <tr>
-<td>🧑‍🍳 <strong>Cashier</strong></td>
-<td>Sign in → <strong>Counter</strong> → tap items → open the cart →
-<strong>Submit order</strong>.</td>
+<td><img class="i" src="assets/icons/cashier.svg" alt="" width="22" height="22"> <strong>Cashier</strong></td>
+<td>Sign in → <strong>Counter</strong> → tap items → open the cart → <strong>Submit order</strong>.</td>
 </tr>
 <tr>
-<td>👑 <strong>Owner</strong></td>
-<td>Sign in with the owner password to unlock
-<strong>Management</strong>.</td>
+<td><img class="i" src="assets/icons/owner.svg" alt="" width="22" height="22"> <strong>Owner</strong></td>
+<td>Sign in with the owner password to unlock <strong>Management</strong>.</td>
 </tr>
 <tr>
-<td>📲 <strong>Install on a phone</strong></td>
-<td>Open the panel in Chrome or Safari, then <em>Install</em> or <em>Add
-to Home screen</em>.</td>
+<td><img class="i" src="assets/icons/install.svg" alt="" width="22" height="22"> <strong>Install on a phone</strong></td>
+<td>Open the panel in Chrome or Safari, then choose <em>Install app</em> or <em>Add to Home Screen</em>.</td>
 </tr>
 <tr>
-<td>🔳 <strong>Shifts with QR</strong></td>
-<td>Each employee has a QR code. Scan it with the scan button in the top
-bar. <strong>Start is green, end is red.</strong></td>
+<td><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="22" height="22"> <strong>Shifts with QR</strong></td>
+<td>Each employee has a QR code. Scan it with the scan button in the top bar. <strong>Starting a shift shows green; ending it shows red.</strong></td>
 </tr>
 <tr>
-<td>⏰ <strong>Forgot to clock out</strong></td>
-<td>Shifts close automatically at the set time (default 21:00). Shifts
-can also be added by hand.</td>
+<td><img class="i" src="assets/icons/clock-out.svg" alt="" width="22" height="22"> <strong>Forgot to clock out</strong></td>
+<td>Shifts close automatically at the set time (default 21:00). Shifts can also be added by hand.</td>
 </tr>
 </tbody>
 </table></div>
-</article><article class="panel" role="tabpanel" id="p-keys"><h2>⌨️ Keyboard shortcuts</h2>
-<p>Press <code>?</code> in the panel to see this list. Shortcuts also
-work with the Persian keyboard. Single-key shortcuts are ignored while
-typing or while a dialog is open.</p>
+</article>
+<article class="panel" role="tabpanel" id="p-shortcuts" aria-labelledby="t-shortcuts">
+<h2><img class="i" src="assets/icons/shortcuts.svg" alt="" width="32" height="32"> Keyboard shortcuts</h2>
+<p>Press <code>?</code> in the panel to see this list. Shortcuts also work with the Persian keyboard. Single-key shortcuts are ignored while typing or while a dialog is open.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -180,12 +205,10 @@ typing or while a dialog is open.</p>
 <tbody>
 <tr>
 <td><code>Alt</code> + <code>1</code> … <code>8</code></td>
-<td>Counter, Orders, Edit Orders, Edit Menu, Profit &amp; Loss, Reports,
-Employees, Security</td>
+<td>Counter, Orders, Edit orders, Edit menu, Profit and loss, Reports, Staff and shifts, Security</td>
 </tr>
 <tr>
-<td><code>/</code> or <code>Ctrl</code> / <code>⌘</code> +
-<code>K</code></td>
+<td><code>/</code> or <code>Ctrl</code> / <code>⌘</code> + <code>K</code></td>
 <td>Search in the current section</td>
 </tr>
 <tr>
@@ -230,49 +253,42 @@ Employees, Security</td>
 </tr>
 </tbody>
 </table></div>
-</article><article class="panel" role="tabpanel" id="p-backup"><h2 id="-backup">💾 Backup</h2>
-<p>A backup is a <code>.sql</code> file in the <code>backups/</code>
-folder. Make one <strong>every week</strong>, and always <strong>before
-updating or deleting data</strong>.</p>
-<blockquote>
-<p><strong>❗ Important:</strong> Backups hold sales data and password hashes. Keep them
-private and copy them somewhere safe. The next backup overwrites the
-file. The database pauses briefly while exporting, so choose a quiet
-time.</p>
-</blockquote>
+</article>
+<article class="panel" role="tabpanel" id="p-backup" aria-labelledby="t-backup">
+<h2><img class="i" src="assets/icons/backup.svg" alt="" width="32" height="32"> Backup</h2>
+<p>A backup is a <code>.sql</code> file in the <code>backups/</code> folder. Make one <strong>every week</strong>, and always <strong>before updating or deleting data</strong>.</p>
+<div class="note important">
+<p><strong>Important:</strong> Backups hold sales data and password hashes. Keep them private and store a copy somewhere safe, because each new backup overwrites the previous file. The database pauses briefly during an export, so choose a quiet time.</p>
+</div>
 <details open>
 <summary><b>Show backup commands</b></summary>
 <br>
 <h3>Full backup</h3>
 <pre><code>npm run db:backup</code></pre>
-<h3>One part only</h3>
+<h3>Back up one part</h3>
 <p><strong>Orders</strong> → <code>orders.sql</code></p>
 <pre><code>npm run db:backup:orders</code></pre>
-<p><strong>Menu (with recipes)</strong> → <code>menu.sql</code>,
-<code>recipes.sql</code></p>
+<p><strong>Menu (with recipes)</strong> → <code>menu.sql</code>, <code>recipes.sql</code></p>
 <pre><code>npm run db:backup:menu</code></pre>
-<p><strong>Ingredients (with recipes)</strong> →
-<code>materials.sql</code>, <code>recipes.sql</code></p>
+<p><strong>Ingredients (with recipes)</strong> → <code>materials.sql</code>, <code>recipes.sql</code></p>
 <pre><code>npm run db:backup:materials</code></pre>
 <p><strong>Recipes</strong> → <code>recipes.sql</code></p>
 <pre><code>npm run db:backup:recipes</code></pre>
 <p><strong>Expenses</strong> → <code>expenses.sql</code></p>
 <pre><code>npm run db:backup:expenses</code></pre>
-<p><strong>Employees (with shifts)</strong> →
-<code>employees.sql</code>, <code>shifts.sql</code></p>
+<p><strong>Employees (with shifts)</strong> → <code>employees.sql</code>, <code>shifts.sql</code></p>
 <pre><code>npm run db:backup:employees</code></pre>
 <p><strong>Shifts</strong> → <code>shifts.sql</code></p>
 <pre><code>npm run db:backup:shifts</code></pre>
-<p><strong>Store settings and passwords</strong> →
-<code>settings.sql</code></p>
+<p><strong>Store settings and passwords</strong> → <code>settings.sql</code></p>
 <pre><code>npm run db:backup:settings</code></pre>
 </details>
-</article><article class="panel" role="tabpanel" id="p-restore"><h2>♻️ Restore</h2>
-<blockquote>
-<p><strong>⛔ Caution:</strong> Restoring a part <strong>replaces</strong> its current
-data with the backup. Make sure the backup file exists first, run the
-commands in order, and do it while nobody is using the panel.</p>
-</blockquote>
+</article>
+<article class="panel" role="tabpanel" id="p-restore" aria-labelledby="t-restore">
+<h2><img class="i" src="assets/icons/restore.svg" alt="" width="32" height="32"> Restore</h2>
+<div class="note caution">
+<p><strong>Caution:</strong> Restoring a part <strong>replaces</strong> its current data with the backup. Make sure the backup file exists first, run the commands in order, and do it while nobody is using the panel.</p>
+</div>
 <details open>
 <summary><b>Show restore commands</b></summary>
 <br>
@@ -311,8 +327,7 @@ commands in order, and do it while nobody is using the panel.</p>
 <details>
 <summary><b>Employees and shifts</b></summary>
 <br>
-<p>Payroll entries live in expenses. If they were deleted too, restore
-<strong>Expenses</strong> as well.</p>
+<p>Payroll entries live in expenses. If they were deleted too, restore <strong>Expenses</strong> as well.</p>
 <pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM shifts; DELETE FROM employees;&quot;</code></pre>
 <pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/employees.sql</code></pre>
 <pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/shifts.sql</code></pre>
@@ -330,30 +345,23 @@ commands in order, and do it while nobody is using the panel.</p>
 <pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/settings.sql</code></pre>
 </details>
 <h3>Go back in time</h3>
-<p>Cloudflare keeps a history of the database: <strong>7 days</strong>
-on the free plan and <strong>30 days</strong> on the paid plan. This
-replaces the whole database with its state at that moment.</p>
+<p>Cloudflare keeps a history of the database: <strong>7 days</strong> on the free plan and <strong>30 days</strong> on the paid plan. This replaces the whole database with its state at that moment.</p>
 <p>Check what is available:</p>
 <pre><code>npx wrangler d1 time-travel info cmp_db</code></pre>
-<p>Before restoring, change the date and time in the command below. They
-are in UTC; Tehran is 3 hours 30 minutes ahead.</p>
+<p>Before restoring, change the date and time in the command below. The time is in UTC; Tehran is 3 hours 30 minutes ahead of UTC.</p>
 <pre><code>npx wrangler d1 time-travel restore cmp_db --timestamp=2026-12-01T09:00:00Z</code></pre>
 <h3>Rebuild from a full backup</h3>
 <p>If the database is lost, create a new one:</p>
 <pre><code>npx wrangler d1 create cmp_db_new</code></pre>
-<p>In <code>wrangler.toml</code>, set <code>database_name</code> to
-<code>cmp_db_new</code> and paste the new <code>database_id</code>. Then
-load the backup:</p>
+<p>In <code>wrangler.toml</code>, set <code>database_name</code> to <code>cmp_db_new</code> and paste the new <code>database_id</code>. Then load the backup:</p>
 <pre><code>npx wrangler d1 execute cmp_db_new --remote --file=./backups/cmp_full.sql</code></pre>
 <pre><code>npm run deploy</code></pre>
-<p>The <code>npm run db:*</code> shortcuts point to <code>cmp_db</code>.
-After a rebuild, change that name in <code>package.json</code> and
-<code>scripts/db-clear.js</code>.</p>
+<p>The <code>npm run db:*</code> shortcuts point to <code>cmp_db</code>. After a rebuild, change that name in <code>package.json</code> and <code>scripts/db-clear.js</code>.</p>
 </details>
-</article><article class="panel" role="tabpanel" id="p-delete"><h2>🧹 Delete data</h2>
-<p>Deleting is <strong>permanent</strong>, so <a href="#-backup">back
-up</a> first. Each command shows what it will remove and waits until you
-type <code>DELETE</code>.</p>
+</article>
+<article class="panel" role="tabpanel" id="p-delete-data" aria-labelledby="t-delete-data">
+<h2><img class="i" src="assets/icons/delete-data.svg" alt="" width="32" height="32"> Delete data</h2>
+<p>Deleting is <strong>permanent</strong>, so <a href="#p-backup">back up</a> first. Each command shows what it will remove and waits until you type <code>DELETE</code>.</p>
 <details open>
 <summary><b>Show delete commands</b></summary>
 <br>
@@ -375,7 +383,7 @@ type <code>DELETE</code>.</p>
 <pre><code>npm run db:clear:stock</code></pre>
 <p><strong>Error logs</strong></p>
 <pre><code>npm run db:clear:errors</code></pre>
-<p><strong>Login history</strong></p>
+<p><strong>Sign-in history</strong></p>
 <pre><code>npm run db:clear:logins</code></pre>
 <p><strong>Sign everyone out</strong></p>
 <pre><code>npm run db:clear:sessions</code></pre>
@@ -383,15 +391,14 @@ type <code>DELETE</code>.</p>
 <pre><code>npm run db:clear:orders -- --before=1405/01/01</code></pre>
 <p>Preview without deleting anything:</p>
 <pre><code>npm run db:clear:orders -- --dry-run</code></pre>
-<p>Options go after <code>--</code>: <code>--local</code> (test
-database), <code>--dry-run</code> (show only), <code>--yes</code> (no
-question).</p>
-<ul>
-<li>These commands do <strong>not</strong> return stock. Deleting an
-order inside the app does.</li>
-</ul>
+<p>Place options after <code>--</code>: <code>--local</code> (test database), <code>--dry-run</code> (show only), <code>--yes</code> (no question).</p>
+<div class="note">
+<p><strong>Note:</strong> These commands do <strong>not</strong> return stock. Deleting an order inside the app does.</p>
+</div>
 </details>
-</article><article class="panel" role="tabpanel" id="p-help"><h2>🛟 Troubleshooting</h2>
+</article>
+<article class="panel" role="tabpanel" id="p-troubleshooting" aria-labelledby="t-troubleshooting">
+<h2><img class="i" src="assets/icons/help.svg" alt="" width="32" height="32"> Troubleshooting</h2>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -410,31 +417,25 @@ order inside the app does.</li>
 </tr>
 <tr>
 <td><code>database_id</code> error on deploy</td>
-<td>Check <a href="#4-set-your-database-id">step 4</a>.</td>
+<td>Check <a href="#set-database-id">step 4</a>.</td>
 </tr>
 <tr>
-<td>New version not showing</td>
-<td>Close the panel completely and reopen it. It updates when no order
-is in progress.</td>
+<td>The new version is not showing</td>
+<td>Close the panel completely and reopen it. It updates when no order is in progress.</td>
 </tr>
 <tr>
 <td>Orders stuck offline</td>
-<td>Connect to the internet and retry from the unsynced orders
-dialog.</td>
+<td>Connect to the internet and retry from the unsynced orders dialog.</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>"Too many attempts" at login:</strong> wait 15 minutes, or
-clear the login history:</p>
+<p><strong>"Too many attempts" at sign-in:</strong> wait 15 minutes, or clear the sign-in history:</p>
 <pre><code>npm run db:clear:logins</code></pre>
-<p><strong>Forgot the owner password:</strong> reset it to
-<code>admin</code>, then change it right away.</p>
+<p><strong>Forgot the owner password:</strong> reset it to <code>admin</code>, then change it right away.</p>
 <pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM settings WHERE key = &#39;admin_pass&#39;;&quot;</code></pre>
 <pre><code>npm run db:init</code></pre>
 <h3>Error logs</h3>
-<p>While signed in as the owner, open <code>/api/admin/error-logs</code>
-on your panel address. Server errors and failed requests from signed-in
-users are listed, newest first, and kept for 30 days.</p>
+<p>While signed in as the owner, open <code>/api/admin/error-logs</code> on your panel address. Server errors and failed requests from signed-in users are listed, newest first, and kept for 30 days.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -445,8 +446,7 @@ users are listed, newest first, and kept for 30 days.</p>
 <tbody>
 <tr>
 <td><code>status</code></td>
-<td><code>4xx</code>, <code>5xx</code>, or one code such as
-<code>401</code></td>
+<td><code>4xx</code>, <code>5xx</code>, or one code such as <code>401</code></td>
 </tr>
 <tr>
 <td><code>limit</code></td>
@@ -456,33 +456,55 @@ users are listed, newest first, and kept for 30 days.</p>
 </table></div>
 <p>Example path:</p>
 <pre><code>/api/admin/error-logs?status=5xx&amp;limit=200</code></pre>
-</article></div></div></section>
+</article>
+</div></div></section>
 <section class="block wrap" id="security"><div class="head rv"><small>Security</small><h2>Owner and cashier, kept apart</h2><p>Checks happen on the server.</p></div>
-<div class="card rv">
-<ul style="padding-left:20px">
-<li>Two roles, cashier and owner, checked on the server for every
-request.</li>
-<li>Passwords are never stored as plain text. They are saved as salted
-hashes from the first sign-in or password change.</li>
+<div class="card flat checks rv">
+<ul>
+<li>Two roles, cashier and owner, checked on the server for every request.</li>
+<li>Passwords are never stored as plain text. They are saved as salted hashes from the first sign-in or password change.</li>
 <li>Sessions last 7 days and can be revoked.</li>
-<li>5 failed logins in 15 minutes block that address for a while.</li>
+<li>Five failed sign-ins within 15 minutes temporarily block that IP address.</li>
 <li>The cashier never receives ingredient costs or profit data.</li>
-<li>Input sizes are limited on the server, and security headers are sent
-with every response.</li>
+<li>Input sizes are limited on the server, and security headers are sent with every response.</li>
 <li>The owner can review successful and failed sign-ins.</li>
 </ul>
 </div></section>
 <section class="block wrap"><div class="head rv"><small>Under the hood</small><h2>Light and self-contained</h2><p>No build step. Fonts, charts and QR tools are bundled.</p></div>
-<div class="tech rv"><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>HTML · CSS · JavaScript</span><span>Chart.js 4.6.4</span><span>qrcode-generator 2.0.4</span><span>jsQR 1.4.0</span><span>Estedad 8.5</span><span>Vazirmatn 33.003</span><span>Service Worker · PWA</span></div>
-<div class="card rv"><div class="tw"><table><thead><tr><th>Part</th><th>Technology</th></tr></thead><tbody>
-<tr><td>Server</td><td>Cloudflare Workers</td></tr>
-<tr><td>Database</td><td>Cloudflare D1 (SQLite)</td></tr>
-<tr><td>Interface</td><td>HTML, CSS and JavaScript, no build step</td></tr>
-<tr><td>App mode</td><td>Service Worker and Web App Manifest</td></tr>
-<tr><td>Background job</td><td>Every 15 minutes: closes shifts, cleans old logs</td></tr>
-</tbody></table></div>
+<div class="tech rv"><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>HTML · CSS · JavaScript</span><span>Vazirmatn Font 33.003</span><span>Chart 4.6.4</span><span>QR Code Reader 1.4.0</span><span>QR Code Generator 2.0.4</span><span>Service Worker · PWA</span></div>
+<div class="card flat rv">
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Technology</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server</td>
+<td>Cloudflare Workers</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>Cloudflare D1 (SQLite)</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td>HTML, CSS and JavaScript, no build step</td>
+</tr>
+<tr>
+<td>App mode</td>
+<td>Service Worker and Web App Manifest</td>
+</tr>
+<tr>
+<td>Background job</td>
+<td>Every 15 minutes: closes shifts, cleans old logs</td>
+</tr>
+</tbody>
+</table></div>
 <pre><code>.
-├── docs/                      README banners and screenshots
+├── docs/                      README banners, icons and screenshots
 ├── migrations/0001_init.sql   tables and defaults
 ├── public/                    interface, icons, offline support
 │   ├── fonts/                 bundled fonts and their licenses
@@ -491,22 +513,74 @@ with every response.</li>
 ├── src/index.js               API and scheduled job
 ├── package.json               npm commands
 ├── package-lock.json          locked versions
-└── wrangler.toml              Cloudflare settings</code></pre></div></section>
-<section class="block wrap" id="libraries"><div class="head rv"><small>Libraries and fonts</small><h2>Everything ships with the project</h2><p>Fonts and browser libraries ship with the project, so nothing is loaded from an outside CDN. Wrangler is installed by <code>npm install</code>.</p></div>
-<div class="card rv"><div class="tw"><table><thead><tr><th>Name</th><th>Version</th><th>Used for</th><th>File</th><th>Size</th><th>Source code</th></tr></thead><tbody>
-<tr><td><strong>Wrangler</strong></td><td>4.177.0</td><td>Deploy and database tool (development only)</td><td><code>package.json</code></td><td>npm</td><td><a href="https://github.com/cloudflare/workers-sdk">cloudflare/workers-sdk</a></td></tr>
-<tr><td><strong>Estedad</strong></td><td>8.5</td><td>Main Persian font</td><td><code>public/fonts/estedad-font.woff2</code></td><td>125 KB</td><td><a href="https://github.com/aminabedi68/Estedad">aminabedi68/Estedad</a></td></tr>
-<tr><td><strong>Vazirmatn</strong></td><td>33.003</td><td>Fallback Persian font</td><td><code>public/fonts/vazirmatn-font.woff2</code></td><td>109 KB</td><td><a href="https://github.com/rastikerdar/vazirmatn">rastikerdar/vazirmatn</a></td></tr>
-<tr><td><strong>Chart.js</strong></td><td>4.6.4</td><td>Report charts</td><td><code>public/vendor/chart.min.js</code></td><td>221 KB</td><td><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td></tr>
-<tr><td><strong>jsQR</strong></td><td>1.4.0</td><td>Reads shift QR codes</td><td><code>public/vendor/qrcode-reader.min.js</code></td><td>138 KB</td><td><a href="https://github.com/cozmo/jsQR">cozmo/jsQR</a></td></tr>
-<tr><td><strong>qrcode-generator</strong></td><td>2.0.4</td><td>Creates employee QR codes</td><td><code>public/vendor/qrcode-generator.min.js</code></td><td>21 KB</td><td><a href="https://github.com/kazuhikoarase/qrcode-generator">kazuhikoarase/qrcode-generator</a></td></tr>
-</tbody></table></div>
-<p>Each library carries its license at the top of its own file. The font license is in <code>public/fonts/font-license.txt</code>.</p></div></section>
-<div class="wrap"><div class="end rv"><h2>Ready for your first order? ☕</h2><p>Follow the setup guide and put the panel online.</p><br><a class="btn" style="background:#fff;color:#0b1830" href="#p-setup">Open the setup guide</a></div></div>
+├── wrangler.toml              Cloudflare settings
+└── LICENSE                    usage terms</code></pre>
+</div></section>
+<section class="block wrap" id="libraries"><div class="head rv"><small>Libraries and fonts</small><h2>Everything ships with the project</h2></div>
+<div class="card flat rv">
+<p>Fonts and browser libraries ship with the project, so nothing is loaded from an outside CDN. Wrangler is installed by <code>npm install</code>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Version</th>
+<th>Used for</th>
+<th>File</th>
+<th>Size</th>
+<th>Source code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Name"><strong>Wrangler</strong></td>
+<td data-label="Version">4.177.0</td>
+<td data-label="Used for">Deploy and database tool (development only)</td>
+<td data-label="File"><code>package.json</code></td>
+<td data-label="Size">npm</td>
+<td data-label="Source code"><a href="https://github.com/cloudflare/workers-sdk">cloudflare/workers-sdk</a></td>
+</tr>
+<tr>
+<td data-label="Name"><strong>Vazirmatn Font</strong></td>
+<td data-label="Version">33.003</td>
+<td data-label="Used for">Main Persian font</td>
+<td data-label="File"><code>public/fonts/vazirmatn-font.woff2</code></td>
+<td data-label="Size">109 KB</td>
+<td data-label="Source code"><a href="https://github.com/rastikerdar/vazirmatn">rastikerdar/vazirmatn</a></td>
+</tr>
+<tr>
+<td data-label="Name"><strong>Chart</strong></td>
+<td data-label="Version">4.6.4</td>
+<td data-label="Used for">Report charts</td>
+<td data-label="File"><code>public/vendor/chart.min.js</code></td>
+<td data-label="Size">221 KB</td>
+<td data-label="Source code"><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
+</tr>
+<tr>
+<td data-label="Name"><strong>QR Code Reader</strong></td>
+<td data-label="Version">1.4.0</td>
+<td data-label="Used for">Reads shift QR codes</td>
+<td data-label="File"><code>public/vendor/qrcode-reader.min.js</code></td>
+<td data-label="Size">138 KB</td>
+<td data-label="Source code"><a href="https://github.com/cozmo/jsQR">cozmo/jsQR</a></td>
+</tr>
+<tr>
+<td data-label="Name"><strong>QR Code Generator</strong></td>
+<td data-label="Version">2.0.4</td>
+<td data-label="Used for">Creates employee QR codes</td>
+<td data-label="File"><code>public/vendor/qrcode-generator.min.js</code></td>
+<td data-label="Size">21 KB</td>
+<td data-label="Source code"><a href="https://github.com/kazuhikoarase/qrcode-generator">kazuhikoarase/qrcode-generator</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each library carries its license at the top of its own file. The font license is in <code>public/fonts/font-license.txt</code>. The icons are based on <a href="https://lucide.dev">Lucide</a>.</p>
+</div></section>
+<div class="wrap"><div class="end rv"><h2>Ready for your first order?</h2><p>Follow the setup guide and put the panel online.</p><a class="btn" href="#p-setup">Open the setup guide</a></div></div>
 </main>
-<footer><p>Proprietary software. <strong>Copyright © 2026 MILO. All Rights Reserved.</strong><br>Use is permitted only for the Owner and for licensees with a written agreement. Copying, modifying, redistributing or reselling is not allowed.<br>CMP was developed for Cafe Kaghazi. All rights remain with MILO.</p><p style="margin-top:14px"><strong>Made With ❤️ By 𝖒𝖎𝖑𝖔</strong></p></footer>
-<button class="ib up" aria-label="Back to top">↑</button>
-<div class="box" role="dialog" aria-modal="true" aria-label="Screenshot" inert><img alt=""><button class="x" aria-label="Close">✕</button><button class="prev" aria-label="Previous">‹</button><button class="next" aria-label="Next">›</button><p></p></div>
-<script src="assets/app.js"></script>
+<footer class="wrap"><nav aria-label="Footer"><a href="#features">Features</a><a href="#screens">Screens</a><a href="#docs">Docs</a><a href="#security">Security</a><a href="#libraries">Libraries</a></nav><p>Proprietary software. <strong>Copyright © 2026 MILO. All Rights Reserved.</strong><br>Use is permitted only to the Owner and to licensees under a written agreement. Copying, modifying, redistributing and reselling are not allowed.<br>CMP was developed for Cafe Kaghazi. All rights remain with MILO.</p><p>Version 8.1.6</p><p><strong>Made With ❤️ By 𝖒𝖎𝖑𝖔</strong></p></footer>
+<nav class="dock" aria-label="Quick access"><a href="#features"><img src="assets/icons/features.svg" alt="" width="26" height="26">Features</a><a href="#screens"><img src="assets/icons/screenshots.svg" alt="" width="26" height="26">Screens</a><a href="#docs"><img src="assets/icons/daily-use.svg" alt="" width="26" height="26">Docs</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Top</a></nav>
+<button type="button" class="ib up" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="box" role="dialog" aria-modal="true" aria-label="Screenshot" inert><img src="assets/img/icon.svg" alt=""><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><button type="button" class="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p></p></div>
+<script src="assets/app.js?v=8.1.6"></script>
 </body>
 </html>
