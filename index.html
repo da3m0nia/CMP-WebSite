@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CMP — پنل مدیریت کافه</title>
+<meta name="description" content="صندوق، هزینه‌ها، سود و ساعت کاری کارکنان در یک برنامه قابل نصب، روی Cloudflare.">
+<meta name="version" content="8.1.6">
+<meta name="theme-color" content="#f3f8ff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="CMP — پنل مدیریت کافه">
+<meta property="og:description" content="صندوق، هزینه‌ها، سود و ساعت کاری کارکنان در یک برنامه قابل نصب.">
+<meta property="og:url" content="https://da3m0nia.github.io/CMP-WebSite/">
+<meta property="og:image" content="https://da3m0nia.github.io/CMP-WebSite/assets/images/showcase/hero-light.webp">
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/vazirmatn-font.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var t;try{t=localStorage.getItem('cmp-theme')}catch(e){}d.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.classList.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="assets/style.css?v=8.1.6">
+</head>
+<body>
+<a class="skip" href="#home">رفتن به محتوا</a>
+<div class="bar" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="top"><nav class="wrap" aria-label="منوی اصلی">
+<a class="brand" href="#home"><img src="assets/images/icon.svg" alt="" width="34" height="34">CMP</a>
+<div class="links" id="links"><i class="pill" aria-hidden="true"></i><a href="#features">امکانات</a><a href="#themes">تم‌ها</a><a href="#screens">تصاویر</a><a href="#docs">راهنما</a><a href="#security">امنیت</a><a href="#libraries">کتابخانه‌ها</a></div>
+<button type="button" class="ib" id="theme" aria-label="تغییر تم روشن و تاریک"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+<button type="button" class="ib menu" aria-label="منو" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</nav></header>
+<main id="home" tabindex="-1">
+<div class="hero wrap">
+<span class="chip"><b></b>نسخه 8.1.6 · قابل نصب</span>
+<h1><span class="w">کافه‌ات</span> <span class="w">را</span> <span class="w">حرفه‌ای</span> <span class="w grad">مدیریت کن.</span></h1>
+<p class="lead">صندوق، هزینه‌ها، سود و ساعت کاری کارکنان در یک برنامه قابل نصب؛ کاملاً فارسی و روی Cloudflare.</p>
+<p class="lead"><strong>طراحی و توسعه اختصاصی برای کافه کاغذی</strong> توسط MILO.</p>
+<div class="cta"><a class="btn main" href="#p-setup">شروع کنید<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a><a class="btn" href="#screens">دیدن تصاویر</a></div>
+<div class="stage"><div class="tilt"><img data-shot="showcase/hero" src="assets/images/showcase/hero-light.webp" alt="پیشخوان CMP در کامپیوتر و گوشی" width="2560" height="1600" fetchpriority="high">
+<div class="float f1"><img src="assets/icons/fast-cashier.svg" alt="" width="28" height="28">تسویه در چند ثانیه</div><div class="float f2"><img src="assets/icons/offline.svg" alt="" width="28" height="28">آفلاین هم کار می‌کند</div><div class="float f3"><img src="assets/icons/real-profit.svg" alt="" width="28" height="28">سود واقعی</div></div></div>
+<ul class="stats wrap"><li class="rv"><b data-count="12">۱۲</b><span>میان‌بر کیبورد</span></li><li class="rv"><b data-count="2">۲</b><span>قالب چاپ: A4 و ۸۰ میلی‌متری</span></li><li class="rv"><b data-count="7">۷</b><span>روز پیش‌بینی فروش</span></li><li class="rv"><b>۰</b><span>وابستگی به CDN بیرونی</span></li></ul>
+</div>
+<div class="marquee" aria-hidden="true"><div><p><span><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="20" height="20">ثبت ورود با QR</span><span><img class="i" src="assets/icons/offline.svg" alt="" width="20" height="20">سفارش آفلاین</span><span><img class="i" src="assets/icons/clock-out.svg" alt="" width="20" height="20">تاریخ شمسی</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">فاکتور A4</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">رسید ۸۰ میلی‌متری</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">هشدار کمبود موجودی</span><span><img class="i" src="assets/icons/reports.svg" alt="" width="20" height="20">خروجی Excel و PDF</span><span><img class="i" src="assets/icons/animations.svg" alt="" width="20" height="20">تم روشن و تاریک</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">فرمول و هزینه</span><span><img class="i" src="assets/icons/real-profit.svg" alt="" width="20" height="20">سود واقعی</span></p><p><span><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="20" height="20">ثبت ورود با QR</span><span><img class="i" src="assets/icons/offline.svg" alt="" width="20" height="20">سفارش آفلاین</span><span><img class="i" src="assets/icons/clock-out.svg" alt="" width="20" height="20">تاریخ شمسی</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">فاکتور A4</span><span><img class="i" src="assets/icons/orders.svg" alt="" width="20" height="20">رسید ۸۰ میلی‌متری</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">هشدار کمبود موجودی</span><span><img class="i" src="assets/icons/reports.svg" alt="" width="20" height="20">خروجی Excel و PDF</span><span><img class="i" src="assets/icons/animations.svg" alt="" width="20" height="20">تم روشن و تاریک</span><span><img class="i" src="assets/icons/ingredients.svg" alt="" width="20" height="20">فرمول و هزینه</span><span><img class="i" src="assets/icons/real-profit.svg" alt="" width="20" height="20">سود واقعی</span></p></div></div>
+<section class="block wrap" id="features"><div class="head rv"><small>امکانات</small><h2>همه‌چیزِ پشت پیشخوان</h2><p>از اولین سفارش روز تا گزارش پایان روز.</p></div>
+<div class="why">
+<div class="card rv"><img class="ico" src="assets/icons/fast-cashier.svg" alt="" width="52" height="52"><h3>صندوق سریع</h3><p>با چند لمس، تعدادی یا گرمی، حساب کنید؛ حتی وقتی اینترنت قطع می‌شود.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/real-profit.svg" alt="" width="52" height="52"><h3>سود واقعی</h3><p>فرمول محصولات، هر فروش را به هزینه و حاشیه سود واقعی تبدیل می‌کند.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/staff-hours.svg" alt="" width="52" height="52"><h3>ساعت کاری ساده</h3><p>ثبت ورود با QR، بستن خودکار شیفت و محاسبه دستمزد.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/free-to-start.svg" alt="" width="52" height="52"><h3>شروع رایگان</h3><p>یک کافه معمولی در طرح رایگان Cloudflare جا می‌شود.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/any-device.svg" alt="" width="52" height="52"><h3>روی هر دستگاه</h3><p>روی گوشی، تبلت و کامپیوتر کار می‌کند و مثل یک برنامه نصب می‌شود.</p></div>
+<div class="card rv"><img class="ico" src="assets/icons/persian-first.svg" alt="" width="52" height="52"><h3>کاملاً فارسی</h3><p>چیدمان راست‌به‌چپ، تاریخ شمسی، قیمت به تومان و تم روشن و تاریک.</p></div>
+</div>
+<div class="bento">
+<article class="card rv wide"><img class="ico" src="assets/icons/counter.svg" alt="" width="52" height="52"><h3>پیشخوان</h3><p>نمای شبکه‌ای یا فهرستی، دسته‌بندی، جستجو، تخفیف مبلغی یا درصدی و حذف با کشیدن در گوشی.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/orders.svg" alt="" width="52" height="52"><h3>سفارش‌ها</h3><p>امروز، این هفته، این ماه، ماه قبل، کل دوره یا بازه دلخواه شمسی. فاکتور A4 و رسید ۸۰ میلی‌متری. با حذف سفارش، مواد آن به انبار برمی‌گردد.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/menu.svg" alt="" width="52" height="52"><h3>منو</h3><p>افزودن، ویرایش، جابه‌جایی با کشیدن، انتخاب گروهی یا غیرفعال‌کردن آیتم بدون حذف آن.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/ingredients.svg" alt="" width="52" height="52"><h3>مواد اولیه و فرمول‌ها</h3><p>قیمت هر ۱۰۰۰ گرم، هر گرم یا هر عدد. پیگیری موجودی، هشدار کمبود (۵۰۰ گرم یا کمتر، ۵۰ عدد یا کمتر) و هزینه و حاشیه سود هر محصول.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/profit-and-loss.svg" alt="" width="52" height="52"><h3>سود و زیان</h3><p>هزینه مواد، هزینه‌های ثابت سرشکن‌شده بر روزها و دستمزدها در یک نما.</p></article>
+<article class="card rv wide"><img class="ico" src="assets/icons/reports.svg" alt="" width="52" height="52"><h3>گزارش‌ها</h3><p>روند فروش، مقایسه دسته‌ها و روزهای هفته، نقشه حرارتی ساعات شلوغ، ۱۰ آیتم پرفروش و کم‌فروش، پیش‌بینی ۷ روزه، مقایسه ماهانه و سالانه، مصرف مواد و روزهای مانده، گزارش روزانه (Z) و خروجی Excel و PDF.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/staff-and-shifts.svg" alt="" width="52" height="52"><h3>کارکنان و شیفت‌ها</h3><p>موقعیت شغلی و نرخ ساعتی، ثبت ورود و خروج با QR، زمان‌سنج زنده، بستن خودکار، شیفت دستی و دستمزد هر نفر.</p></article>
+<article class="card rv wide"><img class="ico" src="assets/icons/offline.svg" alt="" width="52" height="52"><h3>حالت آفلاین</h3><p>سفارش‌ها روی دستگاه ذخیره و پس از وصل‌شدن، یک بار ارسال می‌شوند. فونت، نمودار و ابزار QR داخل برنامه‌اند و به CDN بیرونی نیازی نیست.</p></article>
+<article class="card rv"><img class="ico" src="assets/icons/animations.svg" alt="" width="52" height="52"><h3>سطح انیمیشن</h3><p>کامل، بهینه (کم‌مصرف) یا خاموش؛ برای هر دستگاه جداگانه به خاطر سپرده می‌شود.</p></article>
+</div>
+<p class="aside rv">موجودی انبار همزمان با ثبت سفارش کم می‌شود و هر سفارش <strong>هزینه زمان فروش خود را نگه می‌دارد</strong>؛ پس تغییر قیمت‌ها سود گذشته را عوض نمی‌کند.</p></section>
+<section class="block wrap"><div class="head rv"><small>روند کار</small><h2>یک روز در کافه</h2><p>چهار گام از باز کردن تا بستن.</p></div>
+<ol class="flow">
+<li class="rv"><img class="ico" src="assets/icons/cashier.svg" alt="" width="52" height="52"><h3>ورود</h3><p>صندوق‌دار یا مدیر، هر کدام با رمز خودش.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/counter.svg" alt="" width="52" height="52"><h3>انتخاب آیتم‌ها</h3><p>تعدادی یا گرمی، و در صورت نیاز با تخفیف.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/orders.svg" alt="" width="52" height="52"><h3>ثبت سفارش</h3><p>موجودی انبار در همان لحظه کم می‌شود.</p></li>
+<li class="rv"><img class="ico" src="assets/icons/reports.svg" alt="" width="52" height="52"><h3>پایان روز</h3><p>گزارش Z کل روز را جمع‌بندی می‌کند.</p></li>
+</ol></section>
+<section class="block wrap" id="themes"><div class="head rv"><small>تم‌ها</small><h2>شیفت روز، شیفت شب</h2><p>برای مقایسه پیشخوان روشن و تاریک، دستگیره را بکشید.</p></div>
+<div class="compare rv"><img src="assets/images/desktop/counter-dark.webp" alt="پیشخوان در تم تاریک" loading="lazy" width="2304" height="1512"><img class="over" src="assets/images/desktop/counter-light.webp" alt="پیشخوان در تم روشن" loading="lazy" width="2304" height="1512"><div class="line"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div><input type="range" min="0" max="100" value="50" aria-label="مقایسه تم روشن و تاریک"></div></section>
+<section class="block wrap" id="screens"><div class="head rv"><small>تصاویر</small><h2>ساخته‌شده برای هر صفحه‌ای</h2><p>تصاویر با داده نمونه‌اند. برای بزرگ‌نمایی روی هر کدام بزنید.</p></div>
+<div class="tabs rv" id="device"><button type="button" data-d="desktop"><img src="assets/icons/computer.svg" alt="" width="24" height="24">کامپیوتر</button><button type="button" data-d="mobile"><img src="assets/icons/phone.svg" alt="" width="24" height="24">گوشی</button></div>
+<div id="gal" class="gal"></div>
+<div class="rv"><img class="big" data-shot="showcase/mobile-trio" src="assets/images/showcase/mobile-trio-light.webp" alt="گزارش سود، پیشخوان و سبد خرید در سه گوشی" loading="lazy" width="2400" height="1664"></div>
+<div class="rv"><img class="big r" data-shot="showcase/reports" src="assets/images/showcase/reports-light.webp" alt="سهم دسته‌ها، مقایسه روزهای هفته و نقشه حرارتی ساعات" loading="lazy" width="2560" height="1600"></div></section>
+<section class="block wrap" id="docs"><div class="head rv"><small>راهنما</small><h2>گام به گام تا راه‌اندازی</h2><p>نصب، استفاده روزانه، پشتیبان و رفع مشکل در یک جا.</p></div>
+<div class="docs"><div class="side" role="tablist" aria-label="بخش‌های راهنما">
+<button type="button" role="tab" id="t-setup" data-p="p-setup" aria-controls="p-setup"><img class="i" src="assets/icons/setup.svg" alt="" width="24" height="24"><span>راه‌اندازی</span></button>
+<button type="button" role="tab" id="t-daily-use" data-p="p-daily-use" aria-controls="p-daily-use"><img class="i" src="assets/icons/daily-use.svg" alt="" width="24" height="24"><span>استفاده روزانه</span></button>
+<button type="button" role="tab" id="t-shortcuts" data-p="p-shortcuts" aria-controls="p-shortcuts"><img class="i" src="assets/icons/shortcuts.svg" alt="" width="24" height="24"><span>میان‌برها</span></button>
+<button type="button" role="tab" id="t-backup" data-p="p-backup" aria-controls="p-backup"><img class="i" src="assets/icons/backup.svg" alt="" width="24" height="24"><span>پشتیبان‌گیری</span></button>
+<button type="button" role="tab" id="t-restore" data-p="p-restore" aria-controls="p-restore"><img class="i" src="assets/icons/restore.svg" alt="" width="24" height="24"><span>بازیابی</span></button>
+<button type="button" role="tab" id="t-delete-data" data-p="p-delete-data" aria-controls="p-delete-data"><img class="i" src="assets/icons/delete-data.svg" alt="" width="24" height="24"><span>حذف داده</span></button>
+<button type="button" role="tab" id="t-troubleshooting" data-p="p-troubleshooting" aria-controls="p-troubleshooting"><img class="i" src="assets/icons/help.svg" alt="" width="24" height="24"><span>رفع مشکل</span></button>
+</div><div>
+<article class="panel" role="tabpanel" id="p-setup" aria-labelledby="t-setup">
+<h2><img class="i" src="assets/icons/setup.svg" alt="" width="32" height="32"> راه‌اندازی</h2>
+<p>راه‌اندازی فقط یک بار انجام می‌شود. هر کادر دستور یک <strong>دکمه کپی</strong> دارد: دستور را کپی کنید، در ترمینال جای‌گذاری کنید، <strong>Enter</strong> بزنید و منتظر پایان آن بمانید.</p>
+<h3>پیش‌نیازها</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>نیاز</th>
+<th>از کجا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>حساب Cloudflare</strong> (رایگان)</td>
+<td><a href="https://dash.cloudflare.com/sign-up">ثبت‌نام</a></td>
+</tr>
+<tr>
+<td><strong>Node.js 22.19 یا جدیدتر</strong></td>
+<td>نسخه LTS را از <a href="https://nodejs.org">nodejs.org</a> نصب کنید</td>
+</tr>
+<tr>
+<td><strong>پوشه پروژه</strong></td>
+<td>فایل ZIP را دانلود و باز کنید، یا از <code>git clone</code> استفاده کنید</td>
+</tr>
+</tbody>
+</table></div>
+<p>ترمینال را <strong>داخل پوشه پروژه</strong> باز کنید: در Windows در نوار آدرس File Explorer بنویسید <code>cmd</code>؛ در macOS روی پوشه راست‌کلیک کنید و <em>New Terminal at Folder</em> را بزنید؛ در Linux گزینه <em>Open in Terminal</em> را انتخاب کنید.</p>
+<p>نسخه Node.js را بررسی کنید:</p>
+<pre><code>node -v</code></pre>
+<h3>۱. نصب ابزارها</h3>
+<pre><code>npm install</code></pre>
+<h3>۲. ورود به Cloudflare</h3>
+<p>دستور را اجرا کنید و در برگه‌ای که در مرورگر باز می‌شود <strong>Allow</strong> را بزنید.</p>
+<pre><code>npx wrangler login</code></pre>
+<h3>۳. ساخت پایگاه داده</h3>
+<pre><code>npx wrangler d1 create cmp_db</code></pre>
+<p>مقدار <code>database_id</code> نمایش‌داده‌شده را کپی کنید. اگر Wrangler پیشنهاد داد پایگاه داده را به تنظیمات اضافه کند، پاسخ <strong>No</strong> بدهید.</p>
+<h3 id="set-database-id">۴. ثبت شناسه پایگاه داده</h3>
+<p>فایل <code>wrangler.toml</code> را باز کنید و به‌جای <code>PASTE-YOUR-DATABASE-ID-HERE</code> مقدار <code>database_id</code> خود را بگذارید:</p>
+<pre><code>[[d1_databases]]
+binding = &quot;DB&quot;
+database_name = &quot;cmp_db&quot;
+database_id = &quot;PASTE-YOUR-DATABASE-ID-HERE&quot;</code></pre>
+<h3>۵. ساخت جدول‌ها</h3>
+<pre><code>npm run db:init</code></pre>
+<h3>۶. انتشار برنامه</h3>
+<pre><code>npm run deploy</code></pre>
+<p>این دستور آدرس پنل را نمایش می‌دهد، مثلاً <code>https://cmp.your-name.workers.dev</code>. می‌توانید دامنه خودتان را از داشبورد Cloudflare وصل کنید.</p>
+<h3><img class="i" src="assets/icons/passwords.svg" alt="" width="24" height="24"> ۷. همین حالا هر دو رمز را عوض کنید</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>حساب</th>
+<th>رمز پیش‌فرض</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>صندوق‌دار</td>
+<td><code>user</code></td>
+</tr>
+<tr>
+<td>مدیر</td>
+<td><code>admin</code></td>
+</tr>
+</tbody>
+</table></div>
+<div class="note warning">
+<p><strong>هشدار:</strong> با رمز مدیر وارد شوید، <strong>مدیریت ← تنظیمات امنیتی</strong> را باز کنید و <strong>هر دو</strong> رمز را تغییر دهید. تا پیش از آن، هر کسی رمز پیش‌فرض را بداند می‌تواند وارد شود.</p>
+</div>
+<p>پنل با منوی خالی و بدون مواد اولیه شروع می‌شود. منو، مواد اولیه، قیمت‌ها و کارمندان خود را اضافه کنید.</p>
+<p><img class="i" src="assets/icons/done.svg" alt="" width="22" height="22"> <strong>تمام شد!</strong></p>
+</article>
+<article class="panel" role="tabpanel" id="p-daily-use" aria-labelledby="t-daily-use">
+<h2><img class="i" src="assets/icons/daily-use.svg" alt="" width="32" height="32"> استفاده روزانه</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>کاربر</th>
+<th>کار</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="i" src="assets/icons/cashier.svg" alt="" width="22" height="22"> <strong>صندوق‌دار</strong></td>
+<td>ورود ← <strong>پیشخوان</strong> ← انتخاب آیتم‌ها ← باز کردن سبد خرید ← <strong>ثبت نهایی</strong>.</td>
+</tr>
+<tr>
+<td><img class="i" src="assets/icons/owner.svg" alt="" width="22" height="22"> <strong>مدیر</strong></td>
+<td>برای باز شدن بخش <strong>مدیریت</strong> رمز مدیر را وارد کنید.</td>
+</tr>
+<tr>
+<td><img class="i" src="assets/icons/install.svg" alt="" width="22" height="22"> <strong>نصب روی گوشی</strong></td>
+<td>پنل را در Chrome یا Safari باز کنید و <em>نصب برنامه</em> یا <em>Add to Home Screen</em> را بزنید.</td>
+</tr>
+<tr>
+<td><img class="i" src="assets/icons/qr-shifts.svg" alt="" width="22" height="22"> <strong>شیفت با QR</strong></td>
+<td>هر کارمند یک کد QR دارد. آن را با دکمه اسکن در نوار بالا بخوانید. <strong>شروع شیفت با رنگ سبز و پایان آن با رنگ قرمز</strong> نمایش داده می‌شود.</td>
+</tr>
+<tr>
+<td><img class="i" src="assets/icons/clock-out.svg" alt="" width="22" height="22"> <strong>فراموشی ثبت خروج</strong></td>
+<td>شیفت‌ها در ساعت تعیین‌شده (پیش‌فرض ۲۱:۰۰) خودکار بسته می‌شوند. شیفت را دستی هم می‌شود ثبت کرد.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<article class="panel" role="tabpanel" id="p-shortcuts" aria-labelledby="t-shortcuts">
+<h2><img class="i" src="assets/icons/shortcuts.svg" alt="" width="32" height="32"> میان‌برهای کیبورد</h2>
+<p>برای دیدن این فهرست در پنل کلید <code>?</code> را بزنید. میان‌برها با کیبورد فارسی هم کار می‌کنند. کلیدهای تکی هنگام تایپ یا باز بودن پنجره نادیده گرفته می‌شوند.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>کلیدها</th>
+<th>عملکرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Alt</code> + <code>1</code> … <code>8</code></td>
+<td>پیشخوان، سفارش‌ها، ویرایش سفارش‌ها، ویرایش منو، سود و زیان، گزارش‌ها، کارکنان و شیفت‌ها، تنظیمات امنیتی</td>
+</tr>
+<tr>
+<td><code>/</code> or <code>Ctrl</code> / <code>⌘</code> + <code>K</code></td>
+<td>جستجو در بخش فعلی</td>
+</tr>
+<tr>
+<td><code>1</code> … <code>9</code></td>
+<td>انتخاب دسته‌بندی در پیشخوان</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>C</code></td>
+<td>باز کردن سبد خرید</td>
+</tr>
+<tr>
+<td><code>Ctrl</code> + <code>Enter</code></td>
+<td>تأیید پنجره باز</td>
+</tr>
+<tr>
+<td><code>Shift</code> + <code>Delete</code></td>
+<td>خالی کردن سبد باز</td>
+</tr>
+<tr>
+<td><code>N</code></td>
+<td>آیتم، ماده اولیه، هزینه، کارمند یا شیفت تازه</td>
+</tr>
+<tr>
+<td><code>]</code> / <code>[</code></td>
+<td>برگه بعدی یا قبلی</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>N</code></td>
+<td>اعلان‌ها</td>
+</tr>
+<tr>
+<td><code>Alt</code> + <code>Q</code></td>
+<td>اسکن کد QR شیفت</td>
+</tr>
+<tr>
+<td><code>T</code></td>
+<td>تم روشن یا تاریک</td>
+</tr>
+<tr>
+<td><code>Esc</code></td>
+<td>بستن پنجره یا منوی کناری</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<article class="panel" role="tabpanel" id="p-backup" aria-labelledby="t-backup">
+<h2><img class="i" src="assets/icons/backup.svg" alt="" width="32" height="32"> پشتیبان‌گیری</h2>
+<p>پشتیبان یک فایل <code>.sql</code> در پوشه <code>backups/</code> است. <strong>هر هفته</strong> و همیشه <strong>پیش از به‌روزرسانی یا حذف داده</strong> پشتیبان بگیرید.</p>
+<div class="note important">
+<p><strong>مهم:</strong> پشتیبان‌ها داده فروش و هش رمزها را دارند. محرمانه نگه‌شان دارید و یک نسخه در جای امن بگذارید، چون هر پشتیبان تازه روی فایل قبلی نوشته می‌شود. هنگام خروجی گرفتن، پایگاه داده کمی متوقف می‌شود؛ پس زمان خلوتی را انتخاب کنید.</p>
+</div>
+<details open>
+<summary><b>نمایش دستورهای پشتیبان‌گیری</b></summary>
+<br>
+<h3>پشتیبان کامل</h3>
+<pre><code>npm run db:backup</code></pre>
+<h3>پشتیبان یک بخش</h3>
+<p><strong>سفارش‌ها</strong> ← <code>orders.sql</code></p>
+<pre><code>npm run db:backup:orders</code></pre>
+<p><strong>منو (با فرمول‌ها)</strong> ← <code>menu.sql</code>, <code>recipes.sql</code></p>
+<pre><code>npm run db:backup:menu</code></pre>
+<p><strong>مواد اولیه (با فرمول‌ها)</strong> ← <code>materials.sql</code>, <code>recipes.sql</code></p>
+<pre><code>npm run db:backup:materials</code></pre>
+<p><strong>فرمول‌ها</strong> ← <code>recipes.sql</code></p>
+<pre><code>npm run db:backup:recipes</code></pre>
+<p><strong>هزینه‌ها</strong> ← <code>expenses.sql</code></p>
+<pre><code>npm run db:backup:expenses</code></pre>
+<p><strong>کارمندان (با شیفت‌ها)</strong> ← <code>employees.sql</code>, <code>shifts.sql</code></p>
+<pre><code>npm run db:backup:employees</code></pre>
+<p><strong>شیفت‌ها</strong> ← <code>shifts.sql</code></p>
+<pre><code>npm run db:backup:shifts</code></pre>
+<p><strong>تنظیمات فروشگاه و رمزها</strong> ← <code>settings.sql</code></p>
+<pre><code>npm run db:backup:settings</code></pre>
+</details>
+</article>
+<article class="panel" role="tabpanel" id="p-restore" aria-labelledby="t-restore">
+<h2><img class="i" src="assets/icons/restore.svg" alt="" width="32" height="32"> بازیابی</h2>
+<div class="note caution">
+<p><strong>احتیاط:</strong> بازیابی هر بخش، داده فعلی آن را با پشتیبان <strong>جایگزین می‌کند</strong>. اول مطمئن شوید فایل پشتیبان وجود دارد، دستورها را به ترتیب اجرا کنید و وقتی این کار را انجام دهید که کسی از پنل استفاده نمی‌کند.</p>
+</div>
+<details open>
+<summary><b>نمایش دستورهای بازیابی</b></summary>
+<br>
+<details>
+<summary><b>سفارش‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM orders;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/orders.sql</code></pre>
+</details>
+<details>
+<summary><b>منو و فرمول‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM recipes; DELETE FROM menu;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/menu.sql</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/recipes.sql</code></pre>
+</details>
+<details>
+<summary><b>مواد اولیه و فرمول‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM recipes; DELETE FROM materials;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/materials.sql</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/recipes.sql</code></pre>
+</details>
+<details>
+<summary><b>فرمول‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM recipes;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/recipes.sql</code></pre>
+</details>
+<details>
+<summary><b>هزینه‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM expenses;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/expenses.sql</code></pre>
+</details>
+<details>
+<summary><b>کارمندان و شیفت‌ها</b></summary>
+<br>
+<p>دستمزدهای پرداخت‌شده در هزینه‌ها ثبت می‌شوند. اگر آن‌ها هم حذف شده‌اند، <strong>هزینه‌ها</strong> را نیز بازیابی کنید.</p>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM shifts; DELETE FROM employees;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/employees.sql</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/shifts.sql</code></pre>
+</details>
+<details>
+<summary><b>شیفت‌ها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM shifts;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/shifts.sql</code></pre>
+</details>
+<details>
+<summary><b>تنظیمات فروشگاه و رمزها</b></summary>
+<br>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM settings;&quot;</code></pre>
+<pre><code>npx wrangler d1 execute cmp_db --remote --file=./backups/settings.sql</code></pre>
+</details>
+<h3>برگشت به زمان قبل</h3>
+<p>Cloudflare تاریخچه پایگاه داده را نگه می‌دارد: <strong>۷ روز</strong> در طرح رایگان و <strong>۳۰ روز</strong> در طرح پولی. این کار کل پایگاه داده را به وضعیت همان لحظه برمی‌گرداند.</p>
+<p>موارد موجود را ببینید:</p>
+<pre><code>npx wrangler d1 time-travel info cmp_db</code></pre>
+<p>پیش از بازیابی، تاریخ و ساعت دستور زیر را تغییر دهید. زمان به وقت UTC است و تهران ۳ ساعت و ۳۰ دقیقه جلوتر از UTC است.</p>
+<pre><code>npx wrangler d1 time-travel restore cmp_db --timestamp=2026-12-01T09:00:00Z</code></pre>
+<h3>ساخت دوباره از پشتیبان کامل</h3>
+<p>اگر پایگاه داده از دست رفت، یکی تازه بسازید:</p>
+<pre><code>npx wrangler d1 create cmp_db_new</code></pre>
+<p>در <code>wrangler.toml</code> مقدار <code>database_name</code> را <code>cmp_db_new</code> بگذارید و <code>database_id</code> تازه را وارد کنید. سپس پشتیبان را بارگذاری کنید:</p>
+<pre><code>npx wrangler d1 execute cmp_db_new --remote --file=./backups/cmp_full.sql</code></pre>
+<pre><code>npm run deploy</code></pre>
+<p>دستورهای <code>npm run db:*</code> به <code>cmp_db</code> اشاره می‌کنند. پس از ساخت دوباره، این نام را در <code>package.json</code> و <code>scripts/db-clear.js</code> تغییر دهید.</p>
+</details>
+</article>
+<article class="panel" role="tabpanel" id="p-delete-data" aria-labelledby="t-delete-data">
+<h2><img class="i" src="assets/icons/delete-data.svg" alt="" width="32" height="32"> حذف داده‌ها</h2>
+<p>حذف <strong>برگشت‌ناپذیر</strong> است؛ پس اول <a href="#p-backup">پشتیبان بگیرید</a>. هر دستور نشان می‌دهد چه چیزی حذف می‌شود و تا وقتی <code>DELETE</code> را تایپ نکنید منتظر می‌ماند.</p>
+<details open>
+<summary><b>نمایش دستورهای حذف</b></summary>
+<br>
+<p><strong>همه سفارش‌ها</strong></p>
+<pre><code>npm run db:clear:orders</code></pre>
+<p><strong>هزینه‌های دستی (دستمزدها می‌مانند)</strong></p>
+<pre><code>npm run db:clear:expenses</code></pre>
+<p><strong>تاریخچه شیفت‌ها و دستمزد آن</strong></p>
+<pre><code>npm run db:clear:shifts</code></pre>
+<p><strong>کارمندان، شیفت‌ها و دستمزدها</strong></p>
+<pre><code>npm run db:clear:employees</code></pre>
+<p><strong>منو و همه فرمول‌ها</strong></p>
+<pre><code>npm run db:clear:menu</code></pre>
+<p><strong>مواد اولیه و همه فرمول‌ها</strong></p>
+<pre><code>npm run db:clear:materials</code></pre>
+<p><strong>همه فرمول‌ها</strong></p>
+<pre><code>npm run db:clear:recipes</code></pre>
+<p><strong>صفر کردن همه موجودی‌ها</strong></p>
+<pre><code>npm run db:clear:stock</code></pre>
+<p><strong>گزارش خطاها</strong></p>
+<pre><code>npm run db:clear:errors</code></pre>
+<p><strong>تاریخچه ورودها</strong></p>
+<pre><code>npm run db:clear:logins</code></pre>
+<p><strong>خروج همه کاربران</strong></p>
+<pre><code>npm run db:clear:sessions</code></pre>
+<p><strong>فقط سفارش‌های پیش از یک تاریخ شمسی</strong></p>
+<pre><code>npm run db:clear:orders -- --before=1405/01/01</code></pre>
+<p>پیش‌نمایش بدون حذف:</p>
+<pre><code>npm run db:clear:orders -- --dry-run</code></pre>
+<p>گزینه‌ها را بعد از <code>--</code> بنویسید: <code>--local</code> (پایگاه داده آزمایشی)، <code>--dry-run</code> (فقط نمایش)، <code>--yes</code> (بدون پرسش).</p>
+<div class="note">
+<p><strong>نکته:</strong> این دستورها موجودی انبار را <strong>برنمی‌گردانند</strong>؛ حذف سفارش از داخل برنامه برمی‌گرداند.</p>
+</div>
+</details>
+</article>
+<article class="panel" role="tabpanel" id="p-troubleshooting" aria-labelledby="t-troubleshooting">
+<h2><img class="i" src="assets/icons/help.svg" alt="" width="32" height="32"> رفع مشکل</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>مشکل</th>
+<th>راه حل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>npm</code> یا <code>node</code> پیدا نمی‌شود</td>
+<td>Node.js را نصب کنید و ترمینال تازه‌ای باز کنید.</td>
+</tr>
+<tr>
+<td><code>You are not authenticated</code></td>
+<td>دوباره <code>npx wrangler login</code> را اجرا کنید.</td>
+</tr>
+<tr>
+<td>خطای <code>database_id</code> هنگام انتشار</td>
+<td><a href="#set-database-id">مرحله ۴</a> را بررسی کنید.</td>
+</tr>
+<tr>
+<td>نسخه تازه نمایش داده نمی‌شود</td>
+<td>پنل را کامل ببندید و دوباره باز کنید. وقتی سفارشی در حال ثبت نباشد به‌روز می‌شود.</td>
+</tr>
+<tr>
+<td>سفارش‌ها آفلاین مانده‌اند</td>
+<td>به اینترنت وصل شوید و از پنجره «سفارش‌های همگام‌سازی‌نشده» دوباره تلاش کنید.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>پیام «تعداد تلاش‌ها بیش از حد مجاز است»:</strong> ۱۵ دقیقه صبر کنید یا تاریخچه ورودها را پاک کنید:</p>
+<pre><code>npm run db:clear:logins</code></pre>
+<p><strong>فراموشی رمز مدیر:</strong> آن را به <code>admin</code> برگردانید و بلافاصله تغییرش دهید.</p>
+<pre><code>npx wrangler d1 execute cmp_db --remote --command &quot;DELETE FROM settings WHERE key = &#39;admin_pass&#39;;&quot;</code></pre>
+<pre><code>npm run db:init</code></pre>
+<h3>گزارش خطاها</h3>
+<p>با حساب مدیر وارد شوید و <code>/api/admin/error-logs</code> را روی آدرس پنل باز کنید. خطاهای سرور و درخواست‌های ناموفق کاربران واردشده، از تازه‌ترین، فهرست می‌شوند و ۳۰ روز می‌مانند.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>پارامتر</th>
+<th>مقدارها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>status</code></td>
+<td><code>4xx</code>، <code>5xx</code> یا یک کد مانند <code>401</code></td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td>۱ تا ۲۰۰ (پیش‌فرض ۵۰)</td>
+</tr>
+</tbody>
+</table></div>
+<p>نمونه مسیر:</p>
+<pre><code>/api/admin/error-logs?status=5xx&amp;limit=200</code></pre>
+</article>
+</div></div></section>
+<section class="block wrap" id="security"><div class="head rv"><small>امنیت</small><h2>دسترسی مدیر و صندوق‌دار جداست</h2><p>بررسی‌ها روی سرور انجام می‌شوند.</p></div>
+<div class="card flat checks rv">
+<ul>
+<li>دو نقش صندوق‌دار و مدیر که در هر درخواست روی سرور بررسی می‌شوند.</li>
+<li>رمزها هرگز به صورت متن ساده ذخیره نمی‌شوند؛ از اولین ورود یا تغییر رمز به صورت هش نمک‌دار نگهداری می‌شوند.</li>
+<li>هر نشست ۷ روز اعتبار دارد و قابل لغو است.</li>
+<li>پنج ورود ناموفق در ۱۵ دقیقه، آن نشانی IP را موقتاً مسدود می‌کند.</li>
+<li>صندوق‌دار هیچ‌وقت هزینه مواد یا اطلاعات سود را دریافت نمی‌کند.</li>
+<li>اندازه ورودی‌ها روی سرور محدود است و همه پاسخ‌ها سربرگ امنیتی دارند.</li>
+<li>مدیر می‌تواند ورودهای موفق و ناموفق را ببیند.</li>
+</ul>
+</div></section>
+<section class="block wrap"><div class="head rv"><small>زیر کاپوت</small><h2>سبک و خودبسنده</h2><p>بدون مرحله ساخت؛ فونت، نمودار و ابزار QR داخل برنامه‌اند.</p></div>
+<div class="tech rv"><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>HTML · CSS · JavaScript</span><span>Vazirmatn Font 33.003</span><span>Chart 4.6.4</span><span>QR Code Reader 1.4.0</span><span>QR Code Generator 2.0.4</span><span>Service Worker · PWA</span></div>
+<div class="card flat rv">
+<div class="tw"><table>
+<thead>
+<tr>
+<th>بخش</th>
+<th>فناوری</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سرور</td>
+<td>Cloudflare Workers</td>
+</tr>
+<tr>
+<td>پایگاه داده</td>
+<td>Cloudflare D1 (SQLite)</td>
+</tr>
+<tr>
+<td>رابط کاربری</td>
+<td>HTML، CSS و JavaScript بدون مرحله ساخت</td>
+</tr>
+<tr>
+<td>حالت برنامه</td>
+<td>Service Worker و Web App Manifest</td>
+</tr>
+<tr>
+<td>کار پس‌زمینه</td>
+<td>هر ۱۵ دقیقه: بستن شیفت‌ها و پاک‌سازی گزارش‌های قدیمی</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>مسیر</th>
+<th>محتوا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>docs/</code></td>
+<td>تصاویر و آیکن‌های راهنما</td>
+</tr>
+<tr>
+<td><code>migrations/0001_init.sql</code></td>
+<td>جدول‌ها و مقدارهای پیش‌فرض</td>
+</tr>
+<tr>
+<td><code>public/</code></td>
+<td>رابط کاربری، آیکن‌ها و حالت آفلاین</td>
+</tr>
+<tr>
+<td><code>public/fonts/</code></td>
+<td>فونت و لایسنس آن</td>
+</tr>
+<tr>
+<td><code>public/vendor/</code></td>
+<td>کتابخانه‌ها و لایسنس آن‌ها</td>
+</tr>
+<tr>
+<td><code>scripts/db-clear.js</code></td>
+<td>دستورهای امن حذف</td>
+</tr>
+<tr>
+<td><code>src/index.js</code></td>
+<td>API و کار زمان‌بندی‌شده</td>
+</tr>
+<tr>
+<td><code>package.json</code></td>
+<td>دستورهای npm</td>
+</tr>
+<tr>
+<td><code>package-lock.json</code></td>
+<td>نسخه‌های قفل‌شده</td>
+</tr>
+<tr>
+<td><code>wrangler.toml</code></td>
+<td>تنظیمات Cloudflare</td>
+</tr>
+<tr>
+<td><code>LICENSE</code></td>
+<td>شرایط استفاده</td>
+</tr>
+</tbody>
+</table></div>
+</div></section>
+<section class="block wrap" id="libraries"><div class="head rv"><small>کتابخانه‌ها و فونت</small><h2>همه‌چیز همراه پروژه است</h2></div>
+<div class="card flat rv">
+<div class="tw"><table>
+<thead>
+<tr>
+<th>نام</th>
+<th>نسخه</th>
+<th>کاربرد</th>
+<th>فایل</th>
+<th>حجم</th>
+<th>کد منبع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="نام"><strong>Wrangler</strong></td>
+<td data-label="نسخه">4.177.0</td>
+<td data-label="کاربرد">انتشار و کار با پایگاه داده (فقط توسعه)</td>
+<td data-label="فایل"><code>package.json</code></td>
+<td data-label="حجم">npm</td>
+<td data-label="کد منبع"><a href="https://github.com/cloudflare/workers-sdk">cloudflare/workers-sdk</a></td>
+</tr>
+<tr>
+<td data-label="نام"><strong>Vazirmatn Font</strong></td>
+<td data-label="نسخه">33.003</td>
+<td data-label="کاربرد">فونت اصلی فارسی</td>
+<td data-label="فایل"><code>public/fonts/vazirmatn-font.woff2</code></td>
+<td data-label="حجم"><bdi>109 KB</bdi></td>
+<td data-label="کد منبع"><a href="https://github.com/rastikerdar/vazirmatn">rastikerdar/vazirmatn</a></td>
+</tr>
+<tr>
+<td data-label="نام"><strong>Chart</strong></td>
+<td data-label="نسخه">4.6.4</td>
+<td data-label="کاربرد">نمودارهای گزارش</td>
+<td data-label="فایل"><code>public/vendor/chart.min.js</code></td>
+<td data-label="حجم"><bdi>221 KB</bdi></td>
+<td data-label="کد منبع"><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
+</tr>
+<tr>
+<td data-label="نام"><strong>QR Code Reader</strong></td>
+<td data-label="نسخه">1.4.0</td>
+<td data-label="کاربرد">خواندن کد QR شیفت</td>
+<td data-label="فایل"><code>public/vendor/qrcode-reader.min.js</code></td>
+<td data-label="حجم"><bdi>138 KB</bdi></td>
+<td data-label="کد منبع"><a href="https://github.com/cozmo/jsQR">cozmo/jsQR</a></td>
+</tr>
+<tr>
+<td data-label="نام"><strong>QR Code Generator</strong></td>
+<td data-label="نسخه">2.0.4</td>
+<td data-label="کاربرد">ساخت کد QR کارمندان</td>
+<td data-label="فایل"><code>public/vendor/qrcode-generator.min.js</code></td>
+<td data-label="حجم"><bdi>21 KB</bdi></td>
+<td data-label="کد منبع"><a href="https://github.com/kazuhikoarase/qrcode-generator">kazuhikoarase/qrcode-generator</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>لایسنس هر کتابخانه بالای فایل خودش و لایسنس فونت در <code>public/fonts/font-license.txt</code> است. آیکن‌ها بر پایه <a href="https://lucide.dev">Lucide</a> هستند.</p>
+</div></section>
+<div class="wrap"><div class="end rv"><h2>برای اولین سفارش آماده‌اید؟</h2><p>راهنمای راه‌اندازی را دنبال کنید و پنل را منتشر کنید.</p><a class="btn" href="#p-setup">باز کردن راهنما</a></div></div>
+</main>
+<footer class="wrap"><nav aria-label="پیوندهای پایانی"><a href="#features">امکانات</a><a href="#screens">تصاویر</a><a href="#docs">راهنما</a><a href="#security">امنیت</a><a href="#libraries">کتابخانه‌ها</a></nav><p>نرم‌افزار اختصاصی.<br><strong><bdi dir="ltr">Copyright © 2026 MILO. All Rights Reserved.</bdi></strong><br>استفاده فقط برای مالک و دارندگان مجوز با توافق کتبی مجاز است.<br>کپی، تغییر، بازپخش و فروش مجدد مجاز نیست.<br>CMP برای کافه کاغذی توسعه یافته و همه حقوق آن برای MILO محفوظ است.</p><p>نسخه 8.1.6</p><p><strong><bdi dir="ltr">Made With ❤️ By 𝖒𝖎𝖑𝖔</bdi></strong></p></footer>
+<nav class="dock" aria-label="دسترسی سریع"><a href="#features"><img src="assets/icons/features.svg" alt="" width="26" height="26">امکانات</a><a href="#screens"><img src="assets/icons/screenshots.svg" alt="" width="26" height="26">تصاویر</a><a href="#docs"><img src="assets/icons/daily-use.svg" alt="" width="26" height="26">راهنما</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>بالا</a></nav>
+<button type="button" class="ib up" aria-label="بازگشت به بالا"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="box" role="dialog" aria-modal="true" aria-label="تصویر" inert><img src="assets/images/icon.svg" alt=""><button type="button" class="x" aria-label="بستن"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><button type="button" class="prev" aria-label="قبلی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button type="button" class="next" aria-label="بعدی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p></p></div>
+<script src="assets/app.js?v=8.1.6"></script>
+</body>
+</html>
